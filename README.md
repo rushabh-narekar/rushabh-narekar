@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./banner.svg" alt="Rushabh Narekar, Senior Full Stack Developer" width="100%">
+<img src="./assets/banner.svg" alt="Rushabh Narekar, Senior Full Stack Developer" width="100%">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rushabhnarekar.vercel.app-0f766e?style=for-the-badge&logo=vercel&logoColor=white)](https://rushabhnarekar.vercel.app/)
 
